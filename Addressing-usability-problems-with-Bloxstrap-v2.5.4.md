@@ -8,4 +8,4 @@ This should address all the major pain points before you start using it. Ignore 
 
 3. If you are choosing a preferred lighting technology, keep in mind that you may encounter lighting issues in games. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#preferred-lighting-technology)
 
-4. The option to use old material textures may not work - in which case you'll have to manually add a flag in the flag editor. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#old-material-textures)
+4. The option to use old material textures may not work - in which case you'll have to manually add a flag in the flag editor. [(more info)](https://github.com/bloxstraplabs/bloxstrap/wiki/A-guide-to-FastFlags/a1072fb8a35a000d802a698e6b8084bb2563d5eb#old-material-textures)
